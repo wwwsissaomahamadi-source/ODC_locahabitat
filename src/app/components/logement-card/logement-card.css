@@ -1,0 +1,20 @@
+.carte{
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 16px;
+  max-width: 360px;
+  margin: 15px auto;
+  background-color: rgb(164, 164, 192);
+
+}
+
+.lieu{
+  color: #666;
+
+}
+
+.prix{
+  font-weight: bold;
+  color: #d9480f;
+
+}
