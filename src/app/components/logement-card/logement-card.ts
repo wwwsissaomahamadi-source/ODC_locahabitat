@@ -9,6 +9,6 @@ import { logements } from '../../data/logements.mock';
   templateUrl: './logement-card.html',
 })
 export class LogementCard {
-  protected readonly logement: Logement = 
-    logements[0];
+  protected readonly logement: Logement =
+    logements[1];
 }

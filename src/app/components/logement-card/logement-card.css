@@ -4,7 +4,9 @@
   padding: 16px;
   max-width: 360px;
   margin: 15px auto;
-  background-color: rgb(164, 164, 192);
+  background:white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  
 
 }
 
@@ -18,3 +20,8 @@
   color: #d9480f;
 
 }
+:disabled{
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
